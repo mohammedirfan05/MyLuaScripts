@@ -1,0 +1,7 @@
+print("===================================")
+print("Hello from my GitHub Lua script!")
+print("Script loaded successfully.")
+print("Game Name:", game.Name)
+print("Place ID:", game.PlaceId)
+print("Job ID:", game.JobId)
+print("===================================")
